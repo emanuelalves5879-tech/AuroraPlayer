@@ -6,9 +6,8 @@ O Aurora Player é um projeto de aplicativo desktop desenvolvido em **Kotlin** e
 
 > **Estado do projeto:** fundação inicial em desenvolvimento. A estrutura, a documentação e a primeira interface estão preparadas; o motor de reprodução ainda será selecionado e integrado.
 
-<p align="center">
-  <img src="assets/logo/aurora-mark.svg" alt="Aurora Player" width="120">
-</p>
+<img width="256" height="256" alt="image" src="https://github.com/user-attachments/assets/18bb15a7-d4bc-459c-aa31-ca308e2dbde8" />
+
 
 ## Objetivos
 
