@@ -119,18 +119,18 @@ Para gerar o instalador EXE:
 
 A distribuição de aplicação (app image) é a opção indicada para o pacote portátil. O diretório gerado contém o launcher `.exe` e os componentes de runtime necessários. Para compartilhar, compacte **a pasta inteira**, sem separar o executável dos arquivos ao redor.
 
-O script [`packaging/windows/create-portable-zip.ps1`](packaging/windows/create-portable-zip.ps1) automatiza a compactação da pasta de distribuição depois do build.
+O script [`packaging/windows/create-portable-zip.ps1`](Aurora-Player/packaging/windows/create-portable-zip.ps1) automatiza a compactação da pasta de distribuição depois do build.
 
 > A portabilidade só será considerada validada depois de testar o ZIP em outra instalação limpa do Windows 11, sem JDK ou dependências de desenvolvimento.
 
 ## Documentação
 
-- [Arquitetura](docs/ARCHITECTURE.md)
-- [Roadmap](docs/ROADMAP.md)
-- [Compilação](docs/BUILDING.md)
-- [Distribuição portátil no Windows](docs/WINDOWS_PACKAGING.md)
-- [Avaliação do motor de mídia](docs/MEDIA_ENGINE.md)
-- [Como contribuir](docs/CONTRIBUTING.md)
+- [Arquitetura](Aurora-Player/docs/ARCHITECTURE.md)
+- [Roadmap](Aurora-Player/docs/ROADMAP.md)
+- [Compilação](Aurora-Player/docs/BUILDING.md)
+- [Distribuição portátil no Windows](Aurora-Player/docs/WINDOWS_PACKAGING.md)
+- [Avaliação do motor de mídia](Aurora-Player/docs/MEDIA_ENGINE.md)
+- [Como contribuir](Aurora-Player/docs/CONTRIBUTING.md)
 
 ## Princípios do projeto
 
