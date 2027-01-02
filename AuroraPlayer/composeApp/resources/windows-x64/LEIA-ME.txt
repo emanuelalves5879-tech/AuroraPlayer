@@ -1,0 +1,25 @@
+﻿Aurora Player
+=============
+
+Instalar
+  Dê dois cliques em AuroraPlayer-Setup.exe e siga a tela.
+  Não é preciso administrador, PowerShell, Java, VLC ou codecs.
+  O aplicativo aparece no Menu Iniciar e na área de trabalho.
+
+Versão portátil (ZIP)
+  Extraia a pasta inteira e abra AuroraPlayer.exe.
+
+Atualizar
+  Feche o app e execute o instalador da versão nova.
+  Biblioteca, playlists e configurações ficam em %LOCALAPPDATA%\AuroraPlayer
+  e são mantidas, inclusive ao desinstalar. Para começar do zero, apague essa pasta.
+
+Aviso do Windows
+  O executável não tem assinatura digital. Se o SmartScreen avisar,
+  use "Mais informações" e "Executar assim mesmo" apenas se o arquivo veio de fonte confiável.
+
+Problemas
+  Falhas inesperadas são registradas em %LOCALAPPDATA%\AuroraPlayer\erros.log.
+
+Licenças
+  Veja LICENCAS.txt.

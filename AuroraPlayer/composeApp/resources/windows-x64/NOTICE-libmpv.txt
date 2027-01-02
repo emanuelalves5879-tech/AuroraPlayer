@@ -1,0 +1,3 @@
+Este aplicativo usa a libmpv (https://mpv.io) sob a GNU LGPL 2.1 ou posterior, com FFmpeg.
+A DLL não é modificada e pode ser substituída. Build: https://github.com/zhongfly/mpv-winbuild
+(a versão usada está em mpv-version.txt).
