@@ -63,19 +63,6 @@ A interface utiliza Compose Multiplatform e adota uma identidade visual própria
 
 As capturas de tela oficiais ainda precisam ser adicionadas ao diretório `assets/screenshots/` antes da publicação de uma Release.
 
-## Estado da versão 1.7.0
-
-A versão atual consolida as funcionalidades descritas neste README e as alterações registradas em [`docs/CHANGELOG.md`](docs/CHANGELOG.md).
-
-**A versão 1.7.0 ainda não está validada.** Antes de publicar um instalador ou pacote portátil como release estável, é necessário:
-- executar o workflow de build no Windows;
-- conferir os testes automatizados e o smoke test do executável;
-- testar manualmente em Windows 11 x64, sem JDK instalado;
-- validar reprodução de áudio, vídeo, legendas, biblioteca e metadados;
-- revisar as licenças e atribuições de serviços e bibliotecas de terceiros.
-
-Consulte [`PROJECT_STATUS.md`](PROJECT_STATUS.md) e [`docs/RELEASE_CHECKLIST.md`](docs/RELEASE_CHECKLIST.md).
-
 ## Download e distribuição
 
 Quando houver uma versão aprovada, os pacotes deverão ser publicados na seção **Releases** do GitHub. Até lá, o workflow de CI gera um artefato de validação na aba **Actions**.
