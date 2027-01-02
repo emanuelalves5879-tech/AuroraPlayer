@@ -4,9 +4,7 @@
 
 O Aurora Player é um aplicativo desktop desenvolvido em **Kotlin** e **Compose Multiplatform**, com interface inspirada no Fluent Design do Windows 11. Ele reúne reprodução de mídia local, biblioteca, playlists, favoritos, histórico e organização de filmes e séries em um único aplicativo.
 
-<p align="center">
-  <img src="assets/aurora-player-icon.png" alt="Ícone do Aurora Player" width="96">
-</p>
+AuroraPlayer/assets/aurora-player-icon.png
 
 <p align="center">
   <strong>Versão do código:</strong> 1.7.0 · <strong>Plataforma:</strong> Windows 11 x64 · <strong>Idioma:</strong> Português (Brasil)
